@@ -14,8 +14,8 @@ const DigitalClock = () => {
         setFormattedTime(
             now.toLocaleTimeString([], {
                 hours: '2-digit',
-                minutes:'2-digit',
-                seconds:'2-digit',
+                minutes: '2-digit',
+                seconds: '2-digit',
                 hours12: true,
             })
     );
@@ -28,7 +28,7 @@ const DigitalClock = () => {
 }, []);
 
     return (
-        <div className="flex justify-center align-center items-center bg-black px-15 py-50">
+        <div className="flex justify-center align-center items-center px-15 py-50">
             <div className="flex justify-center align-center text-center bg-gray-900 rounded-4xl px-10 relative border-4">
                 <div className="flex justify-center align-center w-auto text-7xl font-sans px-20 py-60 rounded-4xl font-bold text-green-500">{formattedTime}</div>
             </div>

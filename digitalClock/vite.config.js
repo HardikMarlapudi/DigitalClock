@@ -7,6 +7,6 @@ export default defineConfig({
   base: '/DigitalClock/',
   plugins: [
     react(), 
-    tailwindcss()
+    tailwindcss(),
   ],
 })
